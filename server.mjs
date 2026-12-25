@@ -29,6 +29,6 @@ if (process.argv.includes('--dev')) {
 }
 
 server.listen(port, host, () => {
-  console.log(`Shotline is running at http://127.0.0.1:${port}`)
+  console.log(`ShotPulse is running at http://127.0.0.1:${port}`)
   if (host === '0.0.0.0') console.log(`On your network, use this computer's LAN IP on port ${port}.`)
 })

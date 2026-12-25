@@ -2,6 +2,7 @@ import { useEffect, useReducer, useRef, useState } from 'react'
 import { z } from 'zod'
 import { matchSchema, predictionInput, probability, updateMatch, type Shot } from './match'
 
+// Keep the original key so matches saved before the rename still load.
 const storageKey = 'shotline:current:v1'
 const storageWarning = 'Storage is unavailable. Keep this tab open to retain the match.'
 const predictionResponse = z.object({ goalProbability: probability })

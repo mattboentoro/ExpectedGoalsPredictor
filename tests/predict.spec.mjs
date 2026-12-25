@@ -2,7 +2,7 @@ import { mock } from 'node:test'
 import { test, expect } from '@playwright/test'
 import handler from '../netlify/functions/predict.mjs'
 
-const url = 'https://shotline.example/predict'
+const url = 'https://shotpulse.example/predict'
 const shot = {
   x: 88, y: 50, period: 'FirstHalf', bodyPart: 'RightFoot',
   playType: 'RegularPlay', technique: [], chance: [], buildUp: [],

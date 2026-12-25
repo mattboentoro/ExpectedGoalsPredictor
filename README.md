@@ -1,4 +1,4 @@
-# Shotline
+# ShotPulse
 
 A responsive React and TypeScript soccer shot recorder for one live match. Requires Node.js 22.13 or newer and npm.
 

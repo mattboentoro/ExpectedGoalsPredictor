@@ -15,7 +15,7 @@ function App() {
     <>
       <header className="masthead">
         <div className="masthead-inner">
-          <div className="brand"><img src="/mark.svg" alt="" />Shotline</div>
+          <div className="brand"><img src="/mark.svg" alt="" />ShotPulse</div>
           <span className="tagline">Live xG recorder</span>
           <button className="guide-button" onClick={() => setGuide(true)}><CircleHelp />How it works</button>
         </div>
