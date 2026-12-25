@@ -37,7 +37,7 @@ The current match is stored in **one browser on one origin**, not synced between
 ## Record a match
 
 1. Name the teams, set kit colors and use **Swap sides** to put each team by the goal it defends. Select **Start match**.
-2. Tap or click the shot location to open **Log shot**. The dialog suggests the team attacking that end; change it for a long-range shot if needed. To move the spot without losing your selections, tap the coordinates and pick a new location. With a keyboard, focus the pitch, use the arrow keys (Shift for larger steps) and press Enter.
+2. Tap or click the shot location to open **Log shot**. The dialog suggests the team attacking that end; change it for a long-range shot if needed. To move the spot without losing your selections, tap the map pin and pick a new location. With a keyboard, focus the pitch, use the arrow keys (Shift for larger steps) and press Enter.
 3. Choose a body part, play type and any applicable technique, chance and build-up options. Select **Goal** or **No goal**, then **Save shot**. A goal counts immediately. Predictions run in the background; missing predictions are flagged and can be retried. Removing a shot reverses its score and xG contribution.
 4. **End half** switches sides, rotates both teams' existing shot markers 180 degrees and pauses recording. **Start second half** resumes play with a fresh half clock. New shots appear where you tap. **End match** locks the shot log. You can still review and filter shots, but cannot add, edit or delete them.
 
@@ -45,7 +45,7 @@ Above the pitch, team names and kits sit over the goals they defend. Only the pi
 
 Shot times use **H1** for the first half and **H2** for the second. Open **Filter** in the shot log and choose a team to narrow the list without changing the pitch or match totals. Open the filter again and choose **All teams** to reset it. Hover over a row or focus it with Tab to highlight the corresponding marker in the current pitch orientation. Tap a row or press Enter to bring the pitch into view.
 
-To correct a shot during either half or at half-time, select its pencil in the log. The dialog opens with the recorded details. Select the coordinates to reposition it on the current pitch. **Save changes** updates the same entry, preserves its original half and time, and requests a fresh prediction. The old xG contribution is removed while the new one is pending. **Cancel** leaves the shot unchanged.
+To correct a shot during either half or at half-time, select its pencil in the log. The dialog opens with the recorded details. Select the map pin to reposition it on the current pitch. **Save changes** updates the same entry, preserves its original half and time, and requests a fresh prediction. The old xG contribution is removed while the new one is pending. **Cancel** leaves the shot unchanged.
 
 ## Predictor
 

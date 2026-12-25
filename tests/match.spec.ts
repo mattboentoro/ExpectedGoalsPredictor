@@ -68,6 +68,7 @@ test('both axes follow the selected team and half; team totals round only after 
   await expect(defenders).toHaveText(['City', 'Rovers'])
   await pick(page, 15, 40)
   await expect(shotDialog(page)).toBeVisible()
+  await expect(shotDialog(page)).not.toContainText(/\b[XY]\s+\d/)
   await expect(form(page).getByRole('radio', { name: 'Rovers' })).toBeChecked()
   await form(page).getByText('Left foot').click()
   const play = form(page).getByRole('group', { name: 'Play type' })

@@ -332,9 +332,9 @@ export function Recorder({ match, dispatch }: { match: Match; dispatch: Dispatch
         <Dialog title={draft.original ? 'Edit shot' : 'Log shot'} className="shot-dialog"
           open={!draft.moving} onClose={() => setDraft(null)}
           headerAction={
-            <button type="button" className="coords" title="Change shot location" aria-label="Change shot location"
+            <button type="button" className="icon-button" title="Change shot location" aria-label="Change shot location"
               onClick={() => setDraft({ ...draft, moving: true })}>
-              <MapPin size={14} />X {displayPoint.x.toFixed(1)} &nbsp; Y {displayPoint.y.toFixed(1)}<Pencil size={12} />
+              <MapPin />
             </button>
           }>
           <ShotForm match={match} point={displayPoint} initial={draft.original} onCancel={() => setDraft(null)} onSave={details => {

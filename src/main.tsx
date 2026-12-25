@@ -28,7 +28,7 @@ function App() {
         <Dialog title="How it works" onClose={() => setGuide(false)}>
           <ol className="guide">
             <li><strong>Set the starting sides.</strong> Place each team at the goal it defends in the first half.</li>
-            <li><strong>Tap the shot location.</strong> In the dialog, check the team and shot details, choose Goal or No goal, then tap Save shot. To move the spot, tap the coordinates and pick a new location.</li>
+            <li><strong>Tap the shot location.</strong> In the dialog, check the team and shot details, choose Goal or No goal, then tap Save shot. To move the spot, tap the map pin and pick a new location.</li>
             <li><strong>Follow the score.</strong> Expected goals (xG) add up the model's probabilities for every shot, scored or not. Retry missing predictions from the shot log.</li>
             <li><strong>Find a shot.</strong> Open Filter in the shot log and choose a team or All teams. Hover over a row or focus it with the keyboard to highlight the spot. Tap the row to bring the pitch into view.</li>
             <li><strong>Correct a shot.</strong> Tap its pencil to edit the details or location. Saving recalculates xG and keeps the original half and time. At full-time, shots can no longer be edited or deleted.</li>
